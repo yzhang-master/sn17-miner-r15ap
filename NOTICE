@@ -1,0 +1,52 @@
+Third-party notices
+
+The code in miner404/ comes from the same projects as that in miner404b/ and is used under the same license: what is said below about a file in
+miner404b/ holds for the file of the same name in miner404/ as well, with one difference. Of miner404/js_rules.md, miner404/prompts.py
+and miner404/factory.js only the functions F.text, F.textWidth and F.label of the shape library come from bujhmml/forge3d-r14a-1.
+
+The code in miner404b/ is derived from bottleneck-earbud/greywing-oxburn (https://github.com/bottleneck-earbud/greywing-oxburn),
+used under the MIT License below.
+
+Some wording in miner404b/prompts.py and the size rule for whole rewrites in miner404b/pipeline.py come from
+admiral223/Corvette-r13-v2 (https://github.com/admiral223/Corvette-r13-v2); the switch that leaves the helper library out
+for soft or natural objects comes from bujhmml/forge3d-r13d-1 (https://github.com/bujhmml/forge3d-r13d-1); the magnified
+photo details come from bottleneck-earbud/sedgewarbler-tarn-wick
+(https://github.com/bottleneck-earbud/sedgewarbler-tarn-wick). All are used under the MIT License below.
+
+miner404b/patch.py and the SEARCH/REPLACE edit request text in miner404b/prompts.py come from a project
+released under the MIT License below.
+
+The steps behind the first draft on the newer photos (miner404b/as56.py, miner404b/camera.py), the texts of their requests
+(miner404b/texts56.py, js_rules.md and most of prompts.py in the same folder) and the shape library miner404b/factory.js come
+from bujhmml/forge3d-r14a-1 (https://github.com/bujhmml/forge3d-r14a-1), used under the MIT License below, some words changed.
+That project took the letters of the library from admiral223/Cruiser (https://github.com/admiral223/Cruiser), the text about
+parts first from taohunter251/nightingale-ness-scar (https://github.com/taohunter251/nightingale-ness-scar), the edit about
+small visible details from Olauge-Secret/redpoll-wath-scar (https://github.com/Olauge-Secret/redpoll-wath-scar) and the edit
+part by part from Olauge-Secret/knot-gill-scar (https://github.com/Olauge-Secret/knot-gill-scar), all under the MIT License.
+
+Four sentences in miner404b/versions.py, which this build does not send, come from every523Thing/sanicle71
+(https://github.com/every523Thing/sanicle71), used under the MIT License below.
+
+The files in chooser/first, chooser/second and chooser/third are the weights of three neural networks from bujhmml/forge3d-r14a-1
+(https://github.com/bujhmml/forge3d-r14a-1), used under the MIT License below. Their authors made them from DINOv2
+(https://github.com/facebookresearch/dinov2), Copyright (c) Meta Platforms, Inc. and affiliates, licensed under the Apache
+License, Version 2.0. chooser/rater.py and chooser/tidy.py follow the program of the same project and share short
+expressions with it; they are used under the MIT License below too. chooser/NOTICE says more and has the text of both
+licences.
+
+MIT License
+
+Copyright (c) 2026 The authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
